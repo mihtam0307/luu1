@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Next.js build
+.next/
+out/
+
+# Env - TUYỆT ĐỐI không commit, chứa JWT_SECRET, ENCRYPTION_KEY, Google Client Secret...
+.env
+.env.local
+.env*.local
+
+# Misc
+.DS_Store
+*.log
+npm-debug.log*
